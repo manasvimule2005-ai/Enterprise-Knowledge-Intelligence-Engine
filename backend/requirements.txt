@@ -21,7 +21,7 @@ openai>=1.30
 qdrant-client>=1.9
 alembic>=1.13
 # Optional - install for Presidio NER & OCR:
-# presidio-analyzer
+presidio-analyzer
 # presidio-anonymizer
 # spacy
 # pytesseract
