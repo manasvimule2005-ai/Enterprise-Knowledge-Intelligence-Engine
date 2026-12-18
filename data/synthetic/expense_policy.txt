@@ -1,0 +1,32 @@
+Expense Reimbursement Policy - ACME Corporation
+Department: Finance | Confidentiality: Internal | Date: 2024-01-01
+
+## Eligible Expenses
+
+Business travel including flights, hotels and ground transportation.
+Client entertainment up to $100 per person per event.
+Home office equipment up to $500 per year with manager approval.
+Professional development including conferences and books up to $1,500 per year.
+
+## Approval Thresholds
+
+Expenses under $50: Self-approved via expense portal
+Expenses $50-$500: Manager approval required
+Expenses over $500: Director approval required
+Expenses over $5,000: VP approval required
+
+## Submission Deadline
+
+All expense reports must be submitted within 30 days of the expense date.
+Late submissions will be rejected unless a business justification is provided.
+
+## Receipts
+
+Receipts are required for all expenses over $25.
+Digital receipts are acceptable. Photos of paper receipts are accepted.
+
+## Travel Policy
+
+Economy class is standard for flights under 6 hours.
+Business class is permitted for international flights over 8 hours with VP approval.
+Hotel rates must not exceed $250/night in major cities or $175/night elsewhere.

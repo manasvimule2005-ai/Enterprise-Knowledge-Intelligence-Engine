@@ -1,0 +1,22 @@
+Compensation Bands - ACME Corporation
+Department: HR | Confidentiality: Confidential | Date: 2024-01-01
+
+## Engineering Compensation Bands
+
+Level 1 (Junior Engineer): $80,000 - $100,000
+Level 2 (Mid Engineer): $100,000 - $130,000
+Level 3 (Senior Engineer): $130,000 - $170,000
+Level 4 (Staff Engineer): $170,000 - $220,000
+Level 5 (Principal Engineer): $220,000 - $280,000
+
+## Management Compensation Bands
+
+Engineering Manager: $160,000 - $210,000
+Senior Engineering Manager: $200,000 - $260,000
+VP Engineering: $280,000 - $400,000
+
+## Notes
+
+All bands include base salary only. Equity and bonuses are separate.
+Compensation decisions require approval from HR Business Partner.
+This document is CONFIDENTIAL and must not be shared with employees.

@@ -1,0 +1,34 @@
+Engineering On-Call Runbook - ACME Engineering
+Department: Engineering | Confidentiality: Internal | Date: 2024-03-01
+
+## On-Call Rotation
+
+The engineering on-call rotation covers 24/7 incident response.
+On-call shifts rotate weekly among senior engineers.
+On-call engineers must respond within 15 minutes during business hours.
+On-call engineers must respond within 30 minutes outside business hours.
+
+## Incident Severity Levels
+
+P0 - Critical: Full system outage. Immediate response required. Page entire team.
+P1 - High: Major feature unavailable. Response within 30 minutes.
+P2 - Medium: Degraded performance. Response within 2 hours.
+P3 - Low: Minor issues. Response within 24 hours during business days.
+
+## Escalation Path
+
+P0: On-call engineer → Engineering Manager → VP Engineering → CTO
+P1: On-call engineer → Engineering Manager
+P2-P3: On-call engineer handles autonomously
+
+## Common Troubleshooting
+
+Database connection issues: Check db-primary.acme.internal and run healthcheck.sh
+High CPU on web servers: Check /var/log/app.log and restart with systemctl restart app
+Cache failures: Run redis-cli ping on cache-01.acme.internal
+
+## Post-Incident Process
+
+Create incident report within 24 hours using the template in Confluence.
+Root cause analysis required for all P0 and P1 incidents.
+Blameless post-mortem scheduled within 5 business days for P0 incidents.

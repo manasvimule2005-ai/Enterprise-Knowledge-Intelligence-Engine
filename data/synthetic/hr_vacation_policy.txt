@@ -1,0 +1,24 @@
+HR Vacation Policy - ACME Corporation
+Department: HR | Confidentiality: Internal | Date: 2024-01-15
+
+## Vacation Entitlement
+
+All full-time employees are entitled to 15 days of paid vacation per year.
+Employees with more than 5 years of service receive 20 days per year.
+Part-time employees receive vacation pro-rated based on their working hours.
+
+## Vacation Approval
+
+Vacation requests must be submitted at least 2 weeks in advance via the HR portal.
+Managers must approve or deny vacation requests within 3 business days.
+No more than 2 employees from the same team may take vacation simultaneously.
+
+## Vacation Carryover
+
+Unused vacation days may be carried over to the next year up to a maximum of 5 days.
+Any vacation above the 5-day carryover limit is forfeited at year end.
+Employees who are terminated receive payment for unused vacation up to the carryover limit.
+
+## Contact
+
+For questions about vacation policy, contact hr@acme.com or visit the HR portal.

@@ -1,0 +1,78 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:15-alpine
+    container_name: eke-postgres
+    environment:
+      POSTGRES_USER: eke_user
+      POSTGRES_PASSWORD: eke_password
+      POSTGRES_DB: eke_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U eke_user -d eke_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  qdrant:
+    image: qdrant/qdrant:v1.9.0
+    container_name: eke-qdrant
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    environment:
+      - QDRANT__SERVICE__GRPC_PORT=6334
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: eke-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: eke-backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DATABASE_URL=postgresql://eke_user:eke_password@postgres:5432/eke_db
+      - QDRANT_URL=http://qdrant:6333
+      - USE_IN_MEMORY_VECTOR=false
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - LLM_PROVIDER=extractive
+      - EMBEDDING_MODEL=BAAI/bge-small-en-v1.5
+      - RERANKER_MODEL=cross-encoder/ms-marco-MiniLM-L-6-v2
+    depends_on:
+      postgres:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+    volumes:
+      - ./backend/uploads:/app/uploads
+      - hf_cache:/root/.cache/huggingface
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: eke-frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  postgres_data:
+  qdrant_data:
+  ollama_data:
+  hf_cache:

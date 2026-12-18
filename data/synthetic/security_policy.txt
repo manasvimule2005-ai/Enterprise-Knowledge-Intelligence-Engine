@@ -1,0 +1,34 @@
+Information Security Policy - ACME Corporation
+Department: IT | Confidentiality: Internal | Date: 2024-02-10
+
+## Password Requirements
+
+All employee passwords must be at least 12 characters long.
+Passwords must contain uppercase, lowercase, numbers and special characters.
+Passwords must be changed every 90 days.
+Previous 10 passwords cannot be reused.
+
+## Multi-Factor Authentication
+
+MFA is required for all remote access to company systems.
+MFA is required for access to confidential and restricted data.
+Approved MFA methods: authenticator apps, hardware tokens. SMS is NOT approved.
+
+## Data Classification
+
+Public: Can be shared with anyone
+Internal: For employees only, not for external sharing
+Confidential: Restricted to need-to-know employees and managers
+Restricted: Requires explicit written approval from CISO
+
+## Incident Reporting
+
+Security incidents must be reported to security@acme.com within 1 hour of discovery.
+Data breaches must be reported to the CISO and Legal within 15 minutes.
+Do not attempt to investigate security incidents yourself.
+
+## Device Policy
+
+All company laptops must have full-disk encryption enabled.
+Personal devices (BYOD) are NOT permitted to access confidential or restricted data.
+Lost or stolen devices must be reported to IT immediately.
